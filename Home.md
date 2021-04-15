@@ -3,6 +3,7 @@
 Passo a passo de como fazer uma composição colorida e uma fusão das bandas multiespectrais com a banda pancromatica do sensor WPM do CBERS4A.
 
 1. Na caixa de ferramentas selecione dentro da pasta CBERS4A a ferramenta "RGBN Composite".
+![cx ferramentas](img/cx_ferramentas.png)
 2. Na tela da ferramenta adicione as 4 camadas. BAND3 = red, BAND2 = green, BAND1 = blue e BANDA4 = NIR. Deixe a BAND0 (pancromatica) de fora nesse momento. Em "VRT file" selecione um diretorio e nome de arquivo, não precisa extensão. É para ser um arquivo .vrt. Selecione EXECUTAR.
 3. Selecione a área de interesse em fazer a fusão com a pancromatica de 2m.
 4. Usar a ferramenta "Pansharpening" dentro da pasta CBERS4A.
