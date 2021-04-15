@@ -20,12 +20,15 @@ Passo a passo de como fazer uma composição colorida e uma fusão das bandas mu
 
 5. Em "Panchromatic layer" selecionar a "...BAND0". Em "Multispectral layer" selecionar a composição colorida criada nas etapas anteriores (arquivo VRT). Red/Green/Blue Band serão preenchidas automaticamente, mas a "NIR Band" tem que ser selecionada (nir).
 6. Em "Output extent" selecione "Usar extensão da tela do mapa". Pode-se aproveitar e reprojetar para um SRC local (EPSG:31982 por exemplo) selecionando o mesmo em "Output CRS".
-7. Em "Output layer" não deve ser preenchido, deixar o padrão que é "[Salvar em arquivo temporário]". Agora é só clicar em "Executar"
+7. Em "Output layer" não deve ser preenchido, deixar o padrão que é "[Salvar em arquivo temporário]". Agora é só clicar em EXECUTAR.
 
 ![cx ferramentas](img/resultado_pansharpening.png)
 
 8. Pode demorar algum tempo se a área for muito grande. Após finalizado a camada é adicionada na tela. Pode fechar a janela.
 9. Resultado, imagem colorida com 2 metros de resolução.
+
+![cx ferramentas](img/composicao_rgb.png)
+
 10. Pode-se trocar para uma composição falsa-cor, colocando a banda "nir" no lugar da "green" e a "green" no lugar da "blue" na simbologia do Raster.
 
 ![cx ferramentas](img/composicao_nir.png)
